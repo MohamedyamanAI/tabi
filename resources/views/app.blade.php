@@ -5,6 +5,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
         <meta name="description" content="Powerful time tracking with screenshots, idle detection, and activity tracking. Open source and starting at $1/user/month.">
         <meta name="robots" content="index, follow">
+        <meta name="toolradar-verify" content="toolradar-verify-cyGGpeF5a-T9IwtfG2p3Pt">
         <link rel="canonical" href="{{ url()->current() }}">
 
         <!-- Open Graph -->
