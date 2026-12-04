@@ -44,5 +44,8 @@
     </head>
     <body class="font-sans antialiased">
         @inertia
+        @if (request()->is('/'))
+            @include('partials.featured-badges')
+        @endif
     </body>
 </html>
