@@ -75,5 +75,11 @@
         <a href="https://usefulshelf.co/apps/tabi?utm_source=tabitrack.com&amp;utm_medium=referral&amp;utm_campaign=badge&amp;utm_content=lime" target="_blank" rel="nofollow noopener"><img src="https://usefulshelf.co/badge/tabi.svg?theme=lime" alt="Featured on UsefulShelf" width="248" height="66"></a>
         {{-- ProductsFarm --}}
         <a href="https://productsfarm.com/product/tabi" target="_blank"><img src="https://productsfarm.com/api/badge/tabi" alt="tabi on ProductsFarm" width="220" height="48" /></a>
+        {{-- ProductPerch --}}
+        <a href="https://productperch.com/products/tabi/?ref=badge" target="_blank" rel="noopener"><img src="https://productperch.com/badges/launching-today-light.svg" alt="Launching today on ProductPerch" width="220" height="54"></a>
+        {{-- Invent List --}}
+        <a href="https://inventlist.com/sites/tabi"><img src="https://inventlist.com/sites/tabi/badge/listed" alt="Tabi on InventList" /></a>
+        {{-- IndieHustles --}}
+        <a href="https://indiehustles.com" target="_blank" title="Featured on IndieHustles"><img src="https://indiehustles.com/badge/featured.svg" alt="Featured on IndieHustles" width="220" height="56" /></a>
     </div>
 </div>
